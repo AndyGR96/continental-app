@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Continental</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="configuracion">
+
+        <h1>CONTINENTAL</h1>
+
+        <label>Valor de ficha</label>
+        <input type="number" id="valorFicha" value="1">
+
+        <br><br>
+
+        <label>Fichas iniciales</label>
+        <input type="number" id="fichasIniciales" value="25">
+
+        <br><br>
+
+        <h3>Jugadores</h3>
+
+        <div id="jugadores">
+            <input type="text" placeholder="Jugador 1">
+            <input type="text" placeholder="Jugador 2">
+        </div>
+
+        <button id="btnAgregarJugador">
+            + Agregar jugador
+        </button>
+
+        <br><br>
+
+        <button id="btnIniciar">
+            Iniciar partida
+        </button>
+
+    </div>
+
+    <div id="partida" style="display:none;">
+
+        <h2 id="infoPartida"></h2>
+
+        <div id="tablaContainer"></div>
+
+        <br>
+
+        <button id="btnCapturarRonda">
+            ➕ Capturar ronda
+        </button>
+
+        <button id="btnEditarRonda">
+            ✏️ Editar ronda
+        </button>
+
+        <button id="btnFinalizar">
+            🏁 Finalizar partida
+        </button>
+
+        <br><br>
+
+        <div id="resultados"></div>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
